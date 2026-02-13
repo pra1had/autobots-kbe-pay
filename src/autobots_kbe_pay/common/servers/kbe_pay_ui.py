@@ -23,7 +23,7 @@ load_dotenv()
 logger = get_logger(__file__)
 
 # Application name for tracing and identification
-APP_NAME = "jarvis_chat"
+APP_NAME = "kbe_pay_chat"
 
 # Registration must precede AgentMeta.instance() (called inside create_base_agent).
 register_jarvis_tools()

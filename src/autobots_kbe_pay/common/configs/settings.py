@@ -16,6 +16,7 @@ class Settings(BaseSettings):
 
     # Google API key for agents (Gemini)
     google_api_key: str = Field(default="", description="Google API key for Gemini")
+    anthropic_api_key: str = Field(default="", description="Anthropic API key for Claude")
 
     # Langfuse observability settings
     langfuse_public_key: str = Field(default="", description="Langfuse public key")

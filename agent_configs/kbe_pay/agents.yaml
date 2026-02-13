@@ -4,6 +4,7 @@
 agents:
   schema_processor:
     prompt: "schema_processor"
+    is_default: true
     tools:
       - "write_file_tool"
     batch_enabled: false

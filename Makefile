@@ -61,7 +61,7 @@ DOCKER_CONTAINER_NAME = autobots-agent-jarvis
 
 # Chainlit configuration
 CHAINLIT_PORT = 1337
-CHAINLIT_APP = src/autobots_kbe_pay/servers/kbe_pay_ui.py
+CHAINLIT_APP = src/autobots_kbe_pay/common/servers/kbe_pay_ui.py
 
 # Install project dependencies
 install:
