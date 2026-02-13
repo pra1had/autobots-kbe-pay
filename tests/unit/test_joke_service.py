@@ -2,7 +2,7 @@
 
 import pytest
 
-from autobots_agents_jarvis.services.joke_service import get_joke, list_categories
+from autobots_kbe_pay.common.services.joke_service import get_joke, list_categories
 
 
 def test_list_categories():

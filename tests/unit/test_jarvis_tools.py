@@ -6,9 +6,7 @@ import pytest
 from autobots_devtools_shared_lib.dynagent.models.state import Dynagent
 from langchain.tools import ToolRuntime
 
-from autobots_agents_jarvis.tools.jarvis_tools import (
-    tell_joke,
-)
+from autobots_kbe_pay.common.tools.jarvis_tools import tell_joke
 
 
 @pytest.fixture

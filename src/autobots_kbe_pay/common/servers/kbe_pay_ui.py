@@ -11,8 +11,8 @@ from autobots_devtools_shared_lib.dynagent.agents.base_agent import create_base_
 from autobots_devtools_shared_lib.dynagent.ui.ui_utils import stream_agent_events
 from dotenv import load_dotenv
 
-from autobots_agents_jarvis.tools.jarvis_tools import register_jarvis_tools
-from autobots_agents_jarvis.utils.formatting import format_structured_output
+from autobots_kbe_pay.common.tools.jarvis_tools import register_jarvis_tools
+from autobots_kbe_pay.common.utils.formatting import format_structured_output
 
 if TYPE_CHECKING:
     from langchain_core.runnables import RunnableConfig

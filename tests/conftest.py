@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from autobots_agents_jarvis.configs.settings import Settings
+from autobots_kbe_pay.common.configs.settings import Settings
 
 _JARVIS_CONFIG_CANDIDATES = [
     Path("configs/jarvis"),
@@ -36,9 +36,7 @@ requires_google_api = pytest.mark.skipif(
 @pytest.fixture(autouse=True)
 def _dynagent_env(monkeypatch):
     """Reset agent-config cache and point env vars at the real jarvis config."""
-    from autobots_devtools_shared_lib.dynagent.agents.agent_config_utils import (
-        _reset_agent_config,
-    )
+    from autobots_devtools_shared_lib.dynagent.agents.agent_config_utils import _reset_agent_config
 
     _reset_agent_config()
     if _JARVIS_CONFIG_DIR is not None:
@@ -93,11 +91,9 @@ def oauth_settings() -> Settings:
 def jarvis_registered():
     """Register Jarvis tools; reset after test."""
     from autobots_devtools_shared_lib.dynagent.agents.agent_meta import AgentMeta
-    from autobots_devtools_shared_lib.dynagent.tools.tool_registry import (
-        _reset_usecase_tools,
-    )
+    from autobots_devtools_shared_lib.dynagent.tools.tool_registry import _reset_usecase_tools
 
-    from autobots_agents_jarvis.tools.jarvis_tools import register_jarvis_tools
+    from autobots_kbe_pay.common.tools.jarvis_tools import register_jarvis_tools
 
     _reset_usecase_tools()
     AgentMeta.reset()

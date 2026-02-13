@@ -75,4 +75,4 @@ HEALTHCHECK --interval=30s --timeout=10s --start-period=10s --retries=3 \
     CMD curl -f http://localhost:1337/health || exit 1
 
 # Run the Chainlit application
-CMD ["bash", "sbin/run_jarvis.sh"]
+CMD ["bash", "sbin/run_kbe_pay.sh"]

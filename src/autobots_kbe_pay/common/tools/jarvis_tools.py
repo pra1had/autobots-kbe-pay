@@ -6,13 +6,9 @@ import logging
 from autobots_devtools_shared_lib.dynagent.models.state import Dynagent
 from langchain.tools import ToolRuntime, tool
 
-from autobots_agents_jarvis.services.joke_service import get_joke, list_categories
-from autobots_agents_jarvis.services.weather_service import (
-    get_forecast as weather_get_forecast,
-)
-from autobots_agents_jarvis.services.weather_service import (
-    get_weather as weather_get_weather,
-)
+from autobots_kbe_pay.common.services.joke_service import get_joke, list_categories
+from autobots_kbe_pay.common.services.weather_service import get_forecast as weather_get_forecast
+from autobots_kbe_pay.common.services.weather_service import get_weather as weather_get_weather
 
 logger = logging.getLogger(__name__)
 
@@ -105,9 +101,7 @@ def get_forecast(runtime: ToolRuntime[None, Dynagent], location: str, days: int 
 
 def register_jarvis_tools() -> None:
     """Register all 4 Jarvis tools into the dynagent usecase pool."""
-    from autobots_devtools_shared_lib.dynagent.tools.tool_registry import (
-        register_usecase_tools,
-    )
+    from autobots_devtools_shared_lib.dynagent.tools.tool_registry import register_usecase_tools
 
     register_usecase_tools(
         [

@@ -12,7 +12,7 @@ from autobots_devtools_shared_lib.dynagent.agents.invocation_utils import (
 )
 from dotenv import load_dotenv
 
-from autobots_agents_jarvis.tools.jarvis_tools import register_jarvis_tools
+from autobots_kbe_pay.common.tools.jarvis_tools import register_jarvis_tools
 
 logger = get_logger(__name__)
 load_dotenv()

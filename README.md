@@ -74,10 +74,10 @@ Jarvis is a lightweight multi-agent system with three specialized agents:
    make chainlit-dev
 
    # Or using the run script
-   ./sbin/run_jarvis.sh
+   ./sbin/run_kbe_pay.sh
 
    # Or directly
-   chainlit run src/autobots_agents_jarvis/servers/jarvis_ui.py --port 1337
+   chainlit run src/autobots_kbe_pay/servers/kbe_pay_ui.py --port 1337
    ```
 5. **Open in browser**
 
@@ -126,7 +126,7 @@ Provides weather information:
 The joke_agent supports batch processing for processing multiple joke requests in parallel:
 
 ```python
-from autobots_agents_jarvis.services.jarvis_batch import jarvis_batch
+from autobots_kbe_pay.common.services.jarvis_batch import jarvis_batch
 
 prompts = [
     "Tell me a programming joke",
@@ -146,7 +146,7 @@ for record in result.results:
 ### Running Batch Smoke Tests
 
 ```bash
-cd src/autobots_agents_jarvis/services
+cd src/autobots_kbe_pay/services
 python jarvis_batch.py
 ```
 
@@ -224,7 +224,7 @@ See `.env.example` for all available configuration options:
 
 ```
 autobots-agent-jarvis/
-├── src/autobots_agents_jarvis/
+├── src/autobots_kbe_pay/
 │   ├── agents/
 │   │   └── jarvis_tools.py          # Tool implementations
 │   ├── config/
@@ -235,7 +235,7 @@ autobots-agent-jarvis/
 │   │   └── jarvis_batch.py          # Batch processing
 │   ├── utils/
 │   │   └── formatting.py            # Output formatters
-│   └── jarvis_ui.py                # Chainlit app entry point
+│   └── kbe_pay_ui.py                # Chainlit app entry point
 ├── configs/jarvis/
 │   ├── agents.yaml                  # Agent definitions
 │   ├── prompts/                     # Agent prompt templates
@@ -259,7 +259,7 @@ autobots-agent-jarvis/
 1. **Define the agent** in `configs/jarvis/agents.yaml`
 2. **Create prompt** in `configs/jarvis/prompts/`
 3. **Add output schema** (if needed) in `configs/jarvis/schemas/`
-4. **Implement tools** in `src/autobots_agents_jarvis/agents/jarvis_tools.py`
+4. **Implement tools** in `src/autobots_kbe_pay/agents/jarvis_tools.py`
 5. **Register tools** in `register_jarvis_tools()`
 6. **Add tests** in `tests/`
 
