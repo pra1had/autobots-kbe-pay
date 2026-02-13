@@ -1,5 +1,5 @@
-# ABOUTME: Pydantic settings for jarvis-chat configuration.
-# ABOUTME: Loads environment variables for API keys, Langfuse, and OAuth settings.
+# ABOUTME: Pydantic settings for kbe-pay configuration.
+# ABOUTME: Loads environment variables for API keys, Langfuse, OAuth, and path settings.
 
 from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -39,6 +39,12 @@ class Settings(BaseSettings):
     llm_model: str = Field(
         default="gemini-2.0-flash",
         description="LLM model for agents",
+    )
+
+    # Path settings
+    dynagent_config_root_dir: str = Field(
+        default="payments",
+        description="Base workspace directory for the knowledge base (used to derive all KB paths)",
     )
 
     def is_langfuse_configured(self) -> bool:

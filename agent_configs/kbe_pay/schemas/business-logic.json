@@ -44,24 +44,24 @@
                     "This processing unit validates payment data against predefined rules.",
                     "This flow fetches original payment details from the database."
                 ]
-            },
-            "curatedBusinessLogic": {
-                "type": "array",
-                "description": "Array of business logic statements curated by human experts. These statements may refine, correct, or expand upon the LLM-derived business logic to ensure accuracy and completeness.",
-                "items": {
-                    "type": "string",
-                    "description": "A single business logic statement derived with human curation.",
-                    "examples": [
-                        "This function maps ISO payment data to RJCT-PO format.",
-                        "This processing unit validates payment data against predefined rules.",
-                        "This flow fetches original payment details from the database."
-                    ]
-                }
-            },
-            "metadata": {
-                "$ref": "metadata-schema-spec.json#",
-                "description": "Metadata about the knowledge graph generation"
             }
+        },
+        "curatedBusinessLogic": {
+            "type": "array",
+            "description": "Array of business logic statements curated by human experts. These statements may refine, correct, or expand upon the LLM-derived business logic to ensure accuracy and completeness.",
+            "items": {
+                "type": "string",
+                "description": "A single business logic statement derived with human curation.",
+                "examples": [
+                    "This function maps ISO payment data to RJCT-PO format.",
+                    "This processing unit validates payment data against predefined rules.",
+                    "This flow fetches original payment details from the database."
+                ]
+            }
+        },
+        "metadata": {
+            "$ref": "metadata-schema-spec.json#",
+            "description": "Metadata about the knowledge graph generation"
         }
     }
 }

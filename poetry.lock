@@ -342,7 +342,7 @@ files = [
 
 [[package]]
 name = "autobots-devtools-shared-lib"
-version = "0.1.4"
+version = "0.1.4a4"
 description = "Shared library functions to be used for all autobots projects"
 optional = false
 python-versions = ">=3.12,<4.0.0"
@@ -5648,4 +5648,4 @@ dev = ["pre-commit", "pyright", "pytest", "pytest-asyncio", "pytest-cov", "ruff"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4.0.0"
-content-hash = "4a8e72b8640c2a4c2b1ec819ee6cd72451359f751fa6255b4b249052facfd5a7"
+content-hash = "9bd114adf90556b2e31f2bc7a0df5f2bfe1986a315ca76d7e3e4ad1986a2cec8"

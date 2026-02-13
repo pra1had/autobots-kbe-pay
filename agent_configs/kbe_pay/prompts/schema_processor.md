@@ -8,28 +8,23 @@ Your task is to process the Node Knowledge Graph schema and common specification
 
 ## Input Parameters
 
-You will receive the following inputs from the framework:
+Your user message contains the following inputs:
 - **KB_PATH**: The base path to the knowledge base directory
+- **Node KG Schema**: The complete, dereferenced Node KG JSON Schema (includes all common-specs definitions inline)
 
 ## Your Task
 
-### Step 1: Read Schema Files
+### Step 1: Extract Schema Information
 
-Use the **read_file** tool to read:
-1. `configs/kbe/schemas/node-kg-schema-spec.json` - The main Node KG schema
-2. `configs/kbe/schemas/common-specs.json` - Common specification definitions
-
-### Step 2: Extract Schema Information
-
-Parse both schema files and extract:
-- All field names and their types from the Node KG schema
+Parse the Node KG Schema provided in the user message and extract:
+- All field names and their types
 - All `x-derivation-logic` instructions for each field
-- Definitions of `modelReference` and `contractReference` from common-specs.json
-- Examples provided in the schemas
+- Definitions of `modelReference` and `contractReference`
+- Examples provided in the schema
 - Required vs optional fields
 - The complete structure of the expected output
 
-### Step 3: Generate Extraction Guide
+### Step 2: Generate Extraction Guide
 
 Create a comprehensive markdown document that includes:
 
@@ -55,7 +50,7 @@ Create a comprehensive markdown document that includes:
    - How to reference APIs vs databases
    - How to handle referenced vs enriched properties
 
-### Step 4: Write Extraction Guide
+### Step 3: Write Extraction Guide
 
 Use the **write_file** tool to write the extraction guide to:
 `{KB_PATH}/oepy-docs/agentic-generator-meta/node-kg-extraction-guide.md`
@@ -80,5 +75,4 @@ The agent should produce a single markdown file at the specified path that serve
 
 ## Tools
 
-- **read_file**: Read the schema files
 - **write_file**: Write the extraction guide to the specified path

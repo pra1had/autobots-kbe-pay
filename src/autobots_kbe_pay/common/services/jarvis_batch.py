@@ -4,7 +4,7 @@
 import logging
 
 from autobots_devtools_shared_lib.common.observability.trace_metadata import TraceMetadata
-from autobots_devtools_shared_lib.common.observability.tracing import init_tracing
+from autobots_devtools_shared_lib.common.observability.tracing import flush_tracing, init_tracing
 from autobots_devtools_shared_lib.dynagent.agents.batch import BatchResult, batch_invoker
 from dotenv import load_dotenv
 
@@ -78,6 +78,8 @@ def jarvis_batch(agent_name: str, records: list[str]) -> BatchResult:
         len(result.successes),
         len(result.failures),
     )
+
+    flush_tracing()
 
     return result
 
