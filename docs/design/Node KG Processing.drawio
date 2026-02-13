@@ -1,0 +1,86 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
+  <diagram name="Page-1" id="hI82ZJJU77yX8iMoei8Q">
+    <mxGraphModel dx="1257" dy="1829" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kyf61aoIlWdo11fR-oB5-9" edge="1" parent="1" source="kyf61aoIlWdo11fR-oB5-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="kyf61aoIlWdo11fR-oB5-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-4" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Build Node KG Builder" vertex="1">
+          <mxGeometry height="150" width="160" x="820" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-5" parent="kyf61aoIlWdo11fR-oB5-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="get node KG Schema (fn)" vertex="1">
+          <mxGeometry height="30" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-6" parent="kyf61aoIlWdo11fR-oB5-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Schema Processor (A)" vertex="1">
+          <mxGeometry height="30" width="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-7" parent="kyf61aoIlWdo11fR-oB5-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Node List extractor (fn)" vertex="1">
+          <mxGeometry height="30" width="160" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-29" parent="kyf61aoIlWdo11fR-oB5-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Node Processor Batch (A)" vertex="1">
+          <mxGeometry height="30" width="160" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-8" edge="1" parent="1" source="kyf61aoIlWdo11fR-oB5-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="kyf61aoIlWdo11fR-oB5-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-13" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="KBE" vertex="1">
+          <mxGeometry height="450" width="200" x="60" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-1" parent="kyf61aoIlWdo11fR-oB5-13" style="rounded=0;whiteSpace=wrap;html=1;" value="Node KG Schema" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-16" parent="kyf61aoIlWdo11fR-oB5-13" style="rounded=0;whiteSpace=wrap;html=1;" value="Schema Processor Prompt" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-32" parent="kyf61aoIlWdo11fR-oB5-13" style="rounded=0;whiteSpace=wrap;html=1;" value="Node Processor Prompt" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-14" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Shared Lib" vertex="1">
+          <mxGeometry height="290" width="540" x="520" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-2" parent="kyf61aoIlWdo11fR-oB5-14" style="rounded=1;whiteSpace=wrap;html=1;" value="get schema&amp;nbsp;&lt;div&gt;for agent&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-23" parent="kyf61aoIlWdo11fR-oB5-14" style="rounded=1;whiteSpace=wrap;html=1;" value="read file fn" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-24" parent="kyf61aoIlWdo11fR-oB5-14" style="rounded=1;whiteSpace=wrap;html=1;" value="read file tool" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-15" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Workspace&amp;nbsp;" vertex="1">
+          <mxGeometry height="280" width="510" x="1160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-11" parent="kyf61aoIlWdo11fR-oB5-15" style="rounded=0;whiteSpace=wrap;html=1;" value="Node KG Schema&lt;div&gt;conversion prompt&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-27" parent="kyf61aoIlWdo11fR-oB5-15" style="rounded=0;whiteSpace=wrap;html=1;" value="Node List" vertex="1">
+          <mxGeometry height="60" width="120" x="195" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-21" edge="1" parent="1" source="kyf61aoIlWdo11fR-oB5-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="kyf61aoIlWdo11fR-oB5-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-25" edge="1" parent="1" source="kyf61aoIlWdo11fR-oB5-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="kyf61aoIlWdo11fR-oB5-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-30" edge="1" parent="1" source="kyf61aoIlWdo11fR-oB5-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="kyf61aoIlWdo11fR-oB5-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-34" edge="1" parent="1" source="kyf61aoIlWdo11fR-oB5-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="kyf61aoIlWdo11fR-oB5-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-35" edge="1" parent="1" source="kyf61aoIlWdo11fR-oB5-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="kyf61aoIlWdo11fR-oB5-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kyf61aoIlWdo11fR-oB5-36" edge="1" parent="1" source="kyf61aoIlWdo11fR-oB5-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="kyf61aoIlWdo11fR-oB5-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
